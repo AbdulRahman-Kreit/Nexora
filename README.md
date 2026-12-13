@@ -15,6 +15,17 @@ As the **sole frontend developer**, I engineered the entire client-side architec
 - **Data Visualizations & Reports:** Dynamic charts, KPI cards, and summarized report generation with copy and export options.
 - **Theme & Responsive Design:** Light/dark theme toggle and responsive layout built for desktop and mobile screens.
 
+## Application Modules & Pages
+
+- **Overview:** High-level executive dashboard displaying core revenue KPIs, sales summaries, and top-level performance trends.
+- **Customer Analysis:** Tracks customer segmentation, purchasing behavior, retention patterns, and top-spending accounts.
+- **Products Analysis:** Breaks down individual product performance, best-selling items, category revenue, and inventory movement.
+- **Returns Analysis:** Monitors product return rates, common return reasons, and their financial impact on net sales.
+- **Time Analysis:** Visualizes seasonal trends, peak sales periods, and historical performance across customizable date ranges.
+- **Employee Analysis:** Evaluates sales representative performance, individual revenue targets, and searchable staff metrics.
+- **Reports:** Generates structured, exportable business summaries with quick copy and download options for stakeholders.
+- **Support / FAQ:** Built-in help center guiding users through platform workflows, metrics definitions, and troubleshooting.
+
 ## Frontend Tech Stack
 
 - **Framework:** Next.js
