@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nexora — Sales Data Business Analyzer
 
-## Getting Started
+> **Project Status & Disclaimer:** I architected and developed the entire frontend for this Computer Science graduation project independently. The original backend hosting period has concluded, so live API endpoints are currently offline—please watch the **[Video Walkthrough](http://www.youtube.com/watch?v=MGukNSUWNY0)** to see the full application, interactive charts, and workflows in action.
 
-First, run the development server:
+## Overview
+
+**Nexora** is a Sales Data Business Analyzer built as my Computer Science graduation project. Designed to help businesses transform raw sales records into clear insights, Nexora provides interactive analytics dashboards, visual trend charts, KPI tracking, and structured reporting across overview, customer, return, product, time, and employee metrics.
+
+As the **sole frontend developer**, I engineered the entire client-side architecture, responsive UI system, data visualization views, theme switching, and interactive filters from scratch.
+
+## Key Features
+
+- **Multi-View Analytics:** Dedicated views for Overview, Customer Analysis, Returns Analysis, Products Analysis, Time Analysis, Employee Analysis, Support/FAQ, and Reports.
+- **Interactive Filtering & Timeframes:** Filter data by timeframe (Month, Quarter, Year, 2 Years, 5 Years, Custom, or day ranges), category, region, and search queries (such as searching employees).
+- **Data Visualizations & Reports:** Dynamic charts, KPI cards, and summarized report generation with copy and export options.
+- **Theme & Responsive Design:** Light/dark theme toggle and responsive layout built for desktop and mobile screens.
+
+## Frontend Tech Stack
+
+- **Framework:** Next.js
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **Data Visualization:** Chart.js
+- **Animations:** Framer Motion
+- **Icons:** Font Awesome
+
+## Local Setup
+
+To inspect or run the frontend locally:
 
 ```bash
+# Clone the repository
+git clone [https://github.com/AbdulRahman-Kreit/Nexora.git](https://github.com/AbdulRahman-Kreit/Nexora.git)
+
+# Navigate to the project directory
+cd Nexora
+
+# Install dependencies
+npm install
+
+# Start the development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
